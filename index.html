@@ -1,137 +1,611 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
 
 <title>Nithin Battu | Civil Engineer & Researcher</title>
 
-<meta name="description" content="Nithin Battu, Civil Engineer, M.Tech President's Gold Medalist from GITAM University and former Research Trainee at CSIR-CBRI, Roorkee.">
+<meta name="description"
+      content="Nithin Battu is a Civil Engineer, M.Tech President's Gold Medalist in Construction Technology and Management from GITAM University and former Research Trainee at CSIR-CBRI, Roorkee.">
 
 <meta name="author" content="Nithin Battu">
 
+<meta name="robots" content="index, follow">
+
+<meta name="theme-color" content="#102d18">
+
+<link rel="canonical"
+      href="https://nithin-battu.github.io/">
+
+<link rel="icon" type="image/png" href="logo.png">
+
+<link rel="apple-touch-icon" href="logo.png">
+
+<!-- Social Sharing Metadata -->
+
+<meta property="og:type" content="website">
+
+<meta property="og:title"
+      content="Nithin Battu | Civil Engineer & Researcher">
+
+<meta property="og:description"
+      content="Personal and professional portfolio of Nithin Battu, M.Tech President's Gold Medalist and Civil Engineer.">
+
+<meta property="og:url"
+      content="https://nithin-battu.github.io/">
+
+<meta property="og:image"
+      content="https://nithin-battu.github.io/logo.png">
+
+<meta name="twitter:card" content="summary">
+
+<meta name="twitter:title"
+      content="Nithin Battu | Civil Engineer & Researcher">
+
+<meta name="twitter:description"
+      content="Civil Engineer, Researcher and M.Tech President's Gold Medalist.">
+
+<meta name="twitter:image"
+      content="https://nithin-battu.github.io/logo.png">
+
+<!-- Person Structured Data -->
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nithin Battu",
+    "alternateName": "Battu Nithin",
+    "url": "https://nithin-battu.github.io/",
+    "jobTitle": "Civil Engineer",
+    "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "GITAM Deemed to be University"
+    },
+    "award": "M.Tech President's Gold Medal",
+    "knowsAbout": [
+        "Building Information Modelling",
+        "Construction Project Management",
+        "Lean Construction",
+        "Digital Twin Construction",
+        "Risk Management"
+    ],
+    "sameAs": [
+        "https://www.linkedin.com/in/nithinbattu/",
+        "https://github.com/nithin-battu",
+        "https://sites.google.com/view/nithinbattu/"
+    ]
+}
+</script>
+
 <style>
+
+:root {
+    --primary: #102d18;
+    --background: #081c12;
+    --card: #143523;
+    --gold: #d4af37;
+    --white: #ffffff;
+    --muted: #b9c8be;
+    --border: #42634c;
+}
+
 * {
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #081c12;
-    color: white;
-    text-align: center;
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
 }
 
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+/* HEADER */
+
 header {
-    padding: 25px;
-    background: #102d18;
-    border-bottom: 2px solid #d4af37;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--primary);
+    border-bottom: 1px solid var(--gold);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--white);
 }
 
 .logo {
-    display: inline-block;
-    border: 2px solid #d4af37;
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
     border-radius: 50%;
-    width: 65px;
-    height: 65px;
-    line-height: 61px;
-    font-size: 36px;
-    font-weight: bold;
-    color: #d4af37;
 }
 
+.brand-name {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+
 .hero {
-    padding: 65px 20px;
-    background: linear-gradient(135deg, #081c12, #194d25);
+    text-align: center;
+    padding: 95px 20px;
+    background: linear-gradient(
+        135deg,
+        #081c12,
+        #102d18,
+        #194d25
+    );
+    border-bottom: 1px solid #294a34;
+}
+
+.eyebrow {
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 h1 {
-    font-size: clamp(38px, 7vw, 65px);
-    margin: 20px 0;
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.2;
+    margin: 22px 0;
+    letter-spacing: -1px;
 }
 
 .gold {
-    color: #d4af37;
+    color: var(--gold);
 }
 
 .subtitle {
-    font-size: 20px;
+    font-size: clamp(16px, 2.5vw, 22px);
     line-height: 1.8;
 }
 
 .badge {
     display: inline-block;
-    padding: 12px 20px;
-    border: 1px solid #d4af37;
+    padding: 10px 22px;
+    border: 1px solid var(--gold);
     border-radius: 6px;
-    color: #d4af37;
-    margin-top: 15px;
+    color: var(--gold);
+    margin-top: 24px;
+    font-size: 15px;
+    font-weight: 500;
 }
 
+/* GENERAL SECTIONS */
+
 section {
-    max-width: 900px;
+    max-width: 1100px;
     margin: auto;
-    padding: 40px 25px;
+    padding: 55px 25px;
+    text-align: center;
 }
 
 h2 {
-    color: #d4af37;
+    color: var(--gold);
+    font-size: clamp(25px, 4vw, 32px);
+    margin: 0 0 25px;
+}
+
+.section-line {
+    width: 55px;
+    height: 2px;
+    background: var(--gold);
+    margin: -12px auto 30px;
 }
 
 p {
-    line-height: 1.9;
     font-size: 17px;
+    line-height: 1.9;
 }
 
-.skills {
+.about-text {
+    max-width: 850px;
+    margin: auto;
+    color: #e4ece6;
+}
+
+.about-text strong {
+    color: var(--white);
+}
+
+/* PROFESSIONAL HIGHLIGHTS */
+
+.highlights {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.highlight-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--gold);
+    border-radius: 8px;
+    padding: 28px 18px;
+    transition: transform 0.25s,
+                border-color 0.25s;
+}
+
+.highlight-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+}
+
+.highlight-label {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.highlight-card h3 {
+    color: var(--gold);
+    font-size: 19px;
+    margin: 12px 0 8px;
+}
+
+.highlight-card p {
+    font-size: 14px;
+    margin: 0;
+    color: #dce7df;
+}
+
+/* RESEARCH INTERESTS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
     margin-top: 25px;
 }
 
 .card {
-    padding: 25px 15px;
-    background: #143523;
-    border: 1px solid #42634c;
+    flex: 0 1 calc((100% - 36px) / 3);
+    min-height: 110px;
+    padding: 22px 18px;
+    background: var(--card);
+    border: 1px solid var(--border);
     border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 500;
+    transition: transform 0.25s,
+                border-color 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+}
+
+/* PORTFOLIO AND BUTTONS */
+
+.portfolio-text {
+    max-width: 750px;
+    margin: auto;
+    color: #dce7df;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 30px;
 }
 
 .button {
-    display: inline-block;
-    padding: 16px 30px;
-    margin: 15px;
-    background: #d4af37;
-    color: #081c12;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    background: var(--gold);
+    color: var(--background);
     text-decoration: none;
     font-weight: bold;
+    border: 1px solid var(--gold);
     border-radius: 6px;
+    transition: background 0.25s,
+                transform 0.25s;
 }
 
 .button:hover {
     background: #f0cf65;
+    transform: translateY(-2px);
 }
 
-footer {
-    padding: 25px;
-    background: #050f09;
-    color: #b9c8be;
-    font-size: 14px;
+.button-outline {
+    background: transparent;
+    color: var(--gold);
 }
+
+.button-outline:hover {
+    background: var(--gold);
+    color: var(--background);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 40px 20px 25px;
+    background: #050f09;
+    border-top: 1px solid #294a34;
+    color: var(--muted);
+}
+
+.footer-logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.footer-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin: 12px 0 5px;
+}
+
+.footer-tagline {
+    font-size: 14px;
+    margin: 0;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 24px 0;
+}
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    color: var(--gold);
+    transition: background 0.2s,
+                color 0.2s;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    color: var(--background);
+}
+
+.social-links svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.copyright {
+    border-top: 1px solid #23382a;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 5px;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 850px) {
+
+    .card {
+        flex-basis: calc((100% - 18px) / 2);
+    }
+
+    .highlights {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .highlight-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 12px 15px;
+        gap: 12px;
+    }
+
+    .logo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 18px;
+    }
+
+    .eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    section {
+        padding: 40px 18px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        flex-basis: 100%;
+        min-height: 80px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .button {
+        width: 100%;
+    }
+
+    html {
+        scroll-padding-top: 145px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+}
+
 </style>
+
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <div class="logo">N</div>
+
+    <div class="navbar">
+
+        <a href="#home" class="brand">
+
+            <img src="logo.png"
+                 alt="Nithin Battu personal brand logo"
+                 class="logo">
+
+            <span class="brand-name">
+                Nithin Battu
+            </span>
+
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#research">Research</a>
+
+            <a href="#portfolio">Portfolio</a>
+
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </div>
+
 </header>
 
-<div class="hero">
-    <p>WELCOME TO MY PORTFOLIO</p>
+<main>
 
-    <h1>Nithin <span class="gold">Battu</span></h1>
+<!-- HERO SECTION -->
+
+<div class="hero" id="home">
+
+    <div class="eyebrow">
+        Personal &amp; Professional Portfolio
+    </div>
+
+    <h1>
+        Nithin <span class="gold">Battu</span>
+    </h1>
 
     <div class="subtitle">
         Civil Engineer | Researcher | Digital Construction
@@ -140,60 +614,298 @@ footer {
     <div class="badge">
         M.Tech President's Gold Medalist
     </div>
+
 </div>
 
-<section>
+<!-- ABOUT ME -->
+
+<section id="about">
+
     <h2>About Me</h2>
 
-    <p>
-        I am Nithin Battu, a Civil Engineer and M.Tech
-        President's Gold Medalist in Construction Technology
-        and Management from GITAM Deemed to be University,
-        and former Research Trainee at CSIR-CBRI, Roorkee.
+    <div class="section-line"></div>
+
+    <p class="about-text">
+
+        I am <strong>Nithin Battu</strong>,
+        a Civil Engineer and
+        <strong>M.Tech President's Gold Medalist</strong>
+        in Construction Technology and Management from
+        <strong>GITAM Deemed to be University</strong>,
+        and former Research Trainee at
+        <strong>CSIR-CBRI, Roorkee.</strong>
+
     </p>
 
 </section>
 
-<section>
-    <h2>Research Interests</h2>
+<!-- PROFESSIONAL HIGHLIGHTS -->
 
-    <div class="skills" style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px;">
+<section id="highlights">
 
-        <div class="card" style="flex:0 1 260px;">Building Information Modelling (BIM)</div>
+    <h2>Professional Highlights</h2>
 
-        <div class="card" style="flex:0 1 260px;">Construction Project Management</div>
+    <div class="section-line"></div>
 
-        <div class="card" style="flex:0 1 260px;">Lean Construction</div>
+    <div class="highlights">
 
-        <div class="card" style="flex:0 1 260px;">Digital Twin Construction</div>
+        <div class="highlight-card">
 
-        <div class="card" style="flex:0 1 260px;">Risk Management</div>
+            <div class="highlight-label">
+                Academic Excellence
+            </div>
+
+            <h3>President's Gold Medal</h3>
+
+            <p>GITAM University | 2026</p>
+
+        </div>
+
+        <div class="highlight-card">
+
+            <div class="highlight-label">
+                Research Experience
+            </div>
+
+            <h3>CSIR-CBRI, Roorkee</h3>
+
+            <p>Former Research Trainee</p>
+
+        </div>
+
+        <div class="highlight-card">
+
+            <div class="highlight-label">
+                Specialization
+            </div>
+
+            <h3>Construction Technology &amp; Management</h3>
+
+            <p>Master of Technology</p>
+
+        </div>
 
     </div>
+
 </section>
 
-<section>
+<!-- RESEARCH INTERESTS -->
+
+<section id="research">
+
+    <h2>Research Interests</h2>
+
+    <div class="section-line"></div>
+
+    <div class="skills">
+
+        <div class="card">
+            Building Information Modelling (BIM)
+        </div>
+
+        <div class="card">
+            Construction Project Management
+        </div>
+
+        <div class="card">
+            Lean Construction
+        </div>
+
+        <div class="card">
+            Digital Twin Construction
+        </div>
+
+        <div class="card">
+            Risk Management
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio">
+
     <h2>Explore My Portfolio</h2>
 
-    <p>
-        Discover my education, professional experience,
-        research, awards, publications and technical skills.
+    <div class="section-line"></div>
+
+    <p class="portfolio-text">
+
+        Explore my academic background, professional
+        experience, research projects, awards,
+        publications and technical expertise.
+
     </p>
 
-    <a class="button"
-       href="https://sites.google.com/view/nithinbattu/">
-        View Full Portfolio
-    </a>
+    <div class="buttons">
 
-    <a class="button"
-       href="https://www.linkedin.com/in/nithinbattu/">
-        Connect on LinkedIn
-    </a>
+        <a class="button"
+           href="https://sites.google.com/view/nithinbattu/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            View Full Portfolio &#8599;
+
+        </a>
+
+        <a class="button button-outline"
+           href="https://www.linkedin.com/in/nithinbattu/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Connect on LinkedIn &#8599;
+
+        </a>
+
+    </div>
+
 </section>
 
-<footer>
-    © 2026 Nithin Battu. All Rights Reserved.
+</main>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+
+    <img src="logo.png"
+         alt="Nithin Battu logo"
+         class="footer-logo"
+         loading="lazy">
+
+    <div class="footer-name">
+        NITHIN BATTU
+    </div>
+
+    <p class="footer-tagline">
+        Civil Engineering · Research · Digital Construction
+    </p>
+
+    <p class="footer-tagline">
+        Open to professional networking,
+        research collaborations and academic discussions.
+    </p>
+
+    <div class="social-links">
+
+        <!-- LinkedIn -->
+
+        <a href="https://www.linkedin.com/in/nithinbattu/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="LinkedIn"
+           title="LinkedIn">
+
+            <svg viewBox="0 0 24 24"
+                 aria-hidden="true">
+
+                <path d="M20.45 2H3.55C2.69 2 2 2.68
+                2 3.52v16.96C2 21.32 2.69 22 3.55
+                22h16.9c.86 0 1.55-.68 1.55-1.52V3.52
+                C22 2.68 21.31 2 20.45 2zM8 19H5V9h3v10z
+                M6.5 7.7a1.7 1.7 0 1 1 0-3.4 1.7
+                1.7 0 0 1 0 3.4zM19 19h-3v-5.2
+                c0-1.24-.02-2.84-1.73-2.84-1.73
+                0-2 1.35-2 2.75V19h-3V9h2.88v1.37h.04
+                c.4-.76 1.38-1.56 2.84-1.56C18.07
+                8.81 19 10.8 19 13.38V19z"/>
+
+            </svg>
+
+        </a>
+
+        <!-- GitHub -->
+
+        <a href="https://github.com/nithin-battu"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="GitHub"
+           title="GitHub">
+
+            <svg viewBox="0 0 24 24"
+                 aria-hidden="true">
+
+                <path d="M12 .75a11.25 11.25 0 0 0
+                -3.56 21.92c.56.1.77-.24.77-.54v-2.1
+                c-3.13.68-3.79-1.33-3.79-1.33
+                -.51-1.3-1.25-1.65-1.25-1.65
+                -1.02-.7.08-.69.08-.69
+                1.13.08 1.73 1.16 1.73 1.16
+                1 1.72 2.63 1.22 3.27.93
+                .1-.73.39-1.22.71-1.5
+                -2.5-.28-5.13-1.25-5.13-5.56
+                0-1.23.44-2.24 1.16-3.03
+                -.12-.28-.5-1.43.11-2.98
+                0 0 .95-.3 3.09 1.16
+                .9-.25 1.86-.38 2.82-.38
+                .96 0 1.92.13 2.82.38
+                2.15-1.46 3.09-1.16 3.09-1.16
+                .62 1.55.23 2.7.12 2.98
+                .72.79 1.16 1.8 1.16 3.03
+                0 4.32-2.63 5.27-5.14 5.55
+                .4.35.76 1.03.76 2.08v3.11
+                c0 .3.2.65.77.54A11.25
+                11.25 0 0 0 12 .75z"/>
+
+            </svg>
+
+        </a>
+
+        <!-- Personal Website -->
+
+        <a href="https://sites.google.com/view/nithinbattu/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Personal website"
+           title="Personal website">
+
+            <svg viewBox="0 0 24 24"
+                 aria-hidden="true">
+
+                <path d="M12 2a10 10 0 1 0 0 20
+                10 10 0 0 0 0-20zm6.93 6h-2.95
+                a15.7 15.7 0 0 0-1.38-3.56
+                A8.03 8.03 0 0 1 18.93 8zM12 4
+                c.83 1.2 1.48 2.54 1.88 4h-3.76
+                C10.52 6.54 11.17 5.2 12 4zM4.26
+                14a7.8 7.8 0 0 1 0-4h3.38
+                a16.8 16.8 0 0 0 0 4H4.26zm.81 2h2.95
+                c.31 1.26.77 2.46 1.38 3.56
+                A8.03 8.03 0 0 1 5.07 16zM8.02 8H5.07
+                a8.03 8.03 0 0 1 4.33-3.56
+                A15.7 15.7 0 0 0 8.02 8zM12 20
+                c-.83-1.2-1.48-2.54-1.88-4h3.76
+                c-.4 1.46-1.05 2.8-1.88 4zm2.31-6H9.69
+                a14.5 14.5 0 0 1 0-4h4.62
+                a14.5 14.5 0 0 1 0 4zm.29 5.56
+                c.61-1.1 1.07-2.3 1.38-3.56h2.95
+                a8.03 8.03 0 0 1-4.33 3.56zM16.36 14
+                a16.8 16.8 0 0 0 0-4h3.38
+                a7.8 7.8 0 0 1 0 4h-3.38z"/>
+
+            </svg>
+
+        </a>
+
+    </div>
+
+    <div class="copyright">
+
+        &copy; <span id="year">2026</span>
+        Nithin Battu. All Rights Reserved.
+
+    </div>
+
 </footer>
 
+<script>
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
 </body>
+
 </html>
